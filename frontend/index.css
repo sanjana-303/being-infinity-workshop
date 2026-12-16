@@ -29,15 +29,15 @@
     border-style: 2px solid black;
     padding:15px;
     text-align:center;
-    background-color: blueviolet;
+    background-color: rgb(167, 101, 228);
 }
 .navbar a{
     padding:15px;
     text-decoration:none;
-    color :rgb(102, 8, 242);
+    color :rgb(224, 41, 80);
 }
 .navbar a:hover{
-    background-color:rgb(90, 102, 213);
+    background-color:rgb(27, 209, 69);
     
 }
 body{
